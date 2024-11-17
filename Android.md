@@ -7,7 +7,7 @@ All profiles have been built and tested on the Retroid Pocket 5, Retroid Pocket 
 ![Android-Wiimote-Only-Horizontal](https://github.com/user-attachments/assets/62fcdafd-000b-4361-9eb5-4932c4797247)
 
 ### Profile Name
-`Wiimote-Only-Horizontal`
+`Wiimote-Only-Horizontal` ([Download](https://raw.githubusercontent.com/anthonycaccese/dolphin-controller-profiles/refs/heads/main/Android/Wiimote/Wiimote-Only-Horizontal.ini))
 
 ### Games
 | Name | GameIDs |
@@ -19,7 +19,7 @@ All profiles have been built and tested on the Retroid Pocket 5, Retroid Pocket 
 ![Android-Wiimote-Only-Horizontal-Pointer](https://github.com/user-attachments/assets/4c1fa66e-925d-45c9-8e32-1b834522b47e)
 
 ### Profile Name 
-`Wiimote-Only-Hoirzontal-Pointer` ([Download](https://github.com/anthonycaccese/dolphin-controller-profiles/blob/main/Android/Wiimote/Wiimote-Only-Hoirzontal-Pointer.ini))
+`Wiimote-Only-Hoirzontal-Pointer` ([Download](https://raw.githubusercontent.com/anthonycaccese/dolphin-controller-profiles/refs/heads/main/Android/Wiimote/Wiimote-Only-Hoirzontal-Pointer.ini))
 
 ### Games
 | Name | GameIDs |
