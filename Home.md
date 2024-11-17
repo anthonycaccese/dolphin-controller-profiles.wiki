@@ -1,2 +1,2 @@
-- Android
+- [Android](https://github.com/anthonycaccese/dolphin-controller-profiles/wiki/Android)
 - PC
