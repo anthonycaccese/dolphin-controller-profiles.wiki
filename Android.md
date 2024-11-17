@@ -1,10 +1,10 @@
 ## Wiimote: Horizontal
 ![Android-Wiimote-Only-Horizontal](https://github.com/user-attachments/assets/62fcdafd-000b-4361-9eb5-4932c4797247)
 
-### Profile name: 
+### Profile Name
 `Wiimote-Only-Horizontal`
 
-### Use for:
+### Games
 | Name | GameIDs |
 | -- | -- |
 | Donkey Kong Country Returns | [SF8E01](https://wiki.dolphin-emu.org/index.php?title=SF8E01), [SF8P01](https://wiki.dolphin-emu.org/index.php?title=SF8P01), [SF8J01](https://wiki.dolphin-emu.org/index.php?title=SF8J01) |
@@ -13,10 +13,10 @@
 ## Wiimote: Horizontal w/Pointer
 ![Android-Wiimote-Only-Horizontal-Pointer](https://github.com/user-attachments/assets/4c1fa66e-925d-45c9-8e32-1b834522b47e)
 
-### Profile name: 
+### Profile Name 
 `Wiimote-Only-Hoirzontal-Pointer`
 
-### Use for:
+### Games
 | Name | GameIDs |
 | -- | -- |
 | Kirby's Epic Yarn | [RK5E01](https://wiki.dolphin-emu.org/index.php?title=RK5E01), [RK5P01](https://wiki.dolphin-emu.org/index.php?title=RK5P01), [RK5J01](https://wiki.dolphin-emu.org/index.php?title=RK5J01), [RK5K01](https://wiki.dolphin-emu.org/index.php?title=RK5K01) |
