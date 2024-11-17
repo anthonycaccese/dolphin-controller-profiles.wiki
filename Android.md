@@ -1,3 +1,6 @@
+> [!NOTE]  
+> All profiles have been built and tested on the Retroid Pocket 5 and Odin 2 
+
 ## Wiimote: Horizontal
 ![Android-Wiimote-Only-Horizontal](https://github.com/user-attachments/assets/62fcdafd-000b-4361-9eb5-4932c4797247)
 
