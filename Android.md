@@ -1,5 +1,24 @@
 ## Wiimote: Horizontal
 ![Android-Wiimote-Only-Horizontal](https://github.com/user-attachments/assets/62fcdafd-000b-4361-9eb5-4932c4797247)
 
+### Profile name: 
+`Wiimote-Only-Horizontal`
+
+### Use for:
+| Name | GameIDs |
+| -- | -- |
+| Donkey Kong Country Returns | [SF8E01](https://wiki.dolphin-emu.org/index.php?title=SF8E01), [SF8P01](https://wiki.dolphin-emu.org/index.php?title=SF8P01), [SF8J01](https://wiki.dolphin-emu.org/index.php?title=SF8J01) |
+| Kirby's Return to Dream Land | [SUKE01](https://wiki.dolphin-emu.org/index.php?title=SUKE01), [SUKJ01](https://wiki.dolphin-emu.org/index.php?title=SUKJ01), [SUKP01](https://wiki.dolphin-emu.org/index.php?title=SUKP01), [SUKK01](https://wiki.dolphin-emu.org/index.php?title=SUKK01) |
+
 ## Wiimote: Horizontal w/Pointer
 ![Android-Wiimote-Only-Horizontal-Pointer](https://github.com/user-attachments/assets/4c1fa66e-925d-45c9-8e32-1b834522b47e)
+
+### Profile name: 
+`Wiimote-Only-Hoirzontal-Pointer`
+
+### Use for:
+| Name | GameIDs |
+| -- | -- |
+| Kirby's Epic Yarn | [RK5E01](https://wiki.dolphin-emu.org/index.php?title=RK5E01), [RK5P01](https://wiki.dolphin-emu.org/index.php?title=RK5P01), [RK5J01](https://wiki.dolphin-emu.org/index.php?title=RK5J01), [RK5K01](https://wiki.dolphin-emu.org/index.php?title=RK5K01) |
+| Punch-Out!! | [R7PP01](https://wiki.dolphin-emu.org/index.php?title=R7PP01), [R7PE01](https://wiki.dolphin-emu.org/index.php?title=R7PE01), [R7PJ01](https://wiki.dolphin-emu.org/index.php?title=R7PJ01) |
+| Super Paper Mario | [R8PE01](https://wiki.dolphin-emu.org/index.php?title=R8PE01), [R8PP01](https://wiki.dolphin-emu.org/index.php?title=R8PP01), [R8PK01](https://wiki.dolphin-emu.org/index.php?title=R8PK01), [R8PJ01](https://wiki.dolphin-emu.org/index.php?title=R8PJ01) |
