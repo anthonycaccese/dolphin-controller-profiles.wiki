@@ -1,7 +1,7 @@
 All profiles have been built and tested on the Retroid Pocket 5, Retroid Pocket Mini and Odin 2 
 
 > [!IMPORTANT]  
-> These profiles were built when using the XBox layout. Please set your controller style to `XBox` in Android quick menu.
+> These profiles were built while using an XBox layout. Please set your controller style to `XBox` in Android quick menu in order to use them.
 
 ## Wiimote: Horizontal
 ![Android-Wiimote-Only-Horizontal](https://github.com/user-attachments/assets/62fcdafd-000b-4361-9eb5-4932c4797247)
